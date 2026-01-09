@@ -1,0 +1,133 @@
+body{
+      background-color:black;
+        }
+
+ 
+.top-navbar a {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  margin-right:300px;
+  
+}      
+        
+
+.logo-image{
+  width:45px;
+  height:auto;
+  margin-right:8px;
+  display:inline-block;
+}        
+
+.logo-text{
+    display:inline-block;
+    color:yellow;
+    font-size:28px;
+    font-weight:bolder;
+    text-shadow:200px;
+    line-height: 1;
+    } 
+
+.zenmart-search {
+  display:flex;
+  align-items: center;
+  width: 100%;
+  max-width:500px;
+  margin-left:0;
+  justify-content: center;
+  
+}
+
+.category-select {
+  max-width: 70px;
+  height:40px;
+  font-size:12px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  padding:2px 6px;
+}
+
+.search-input {
+  height:40px;
+  font-size:12px;
+  padding:10px 20px; 
+  border-radius:0;
+  width:70%;
+}
+
+.search-btn {
+  height:40px;   
+  background-color:yellow;
+  padding:0 10px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.search-btn i {
+  color: black;
+  font-size: 14px;
+}
+
+.nav-link-item {
+    padding: 8px 10px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 280px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1001;
+    border-radius: 4px;
+    top: 100%;
+    left: 0;
+    color: var(--amazon-text);
+    padding: 20px;
+}
+
+
+
+.cart-link {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+}
+
+.cart-link:hover {
+    border-color: white;
+    color: white;
+    text-decoration: none;
+}
+
+.cart-count {
+    color: var(--amazon-yellow);
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 3px;
+}
+
+.cart-text {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.delivery {
+    display: flex;
+   font-size: small;
+    color: white;
+    
+}
+
